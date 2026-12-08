@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose the best subscription plan for your needs">
+    <title>Pricing Plans | Choose Your Plan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="page-header">
+            <p class="subtitle">SIMPLE AND TRANSPARENT</p>
+            <h1>Choose Your <span>Plan</span></h1>
+            <p class="description">
+                Find the perfect plan that fits your needs and budget.
+            </p>
+
+            <!-- Billing Toggle -->
+            <div class="billing-toggle">
+                <span id="monthly-label" class="billing-label active">
+                    Monthly
+                </span>
+
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider"></span>
+                </label>
+
+                <span id="yearly-label" class="billing-label">
+                    Yearly
+                </span>
+
+                <span class="discount">Save 20%</span>
+            </div>
+        </header>
+
+        <!-- Pricing Cards -->
+        <section class="pricing-grid">
+
+            <!-- Basic Plan -->
+            <article class="pricing-card">
+                <div class="plan-icon">🌱</div>
+                <h2>Basic</h2>
+                <p class="plan-description">Perfect for getting started.</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="499" data-yearly="399">
+                        499
+                    </span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn" data-plan="Basic">
+                    Get Started
+                </button>
+
+                <div class="features">
+                    <h3>What's included</h3>
+                    <ul>
+                        <li>✓ 1 User Account</li>
+                        <li>✓ Basic Features</li>
+                        <li>✓ 5 Projects</li>
+                        <li>✓ Email Support</li>
+                        <li class="unavailable">✕ Priority Support</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Pro Plan -->
+            <article class="pricing-card popular">
+
+                <div class="popular-badge">MOST POPULAR</div>
+
+                <div class="plan-icon">🚀</div>
+                <h2>Professional</h2>
+                <p class="plan-description">For growing developers and teams.</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="999" data-yearly="799">
+                        999
+                    </span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn featured-btn" data-plan="Professional">
+                    Get Started
+                </button>
+
+                <div class="features">
+                    <h3>What's included</h3>
+                    <ul>
+                        <li>✓ 5 User Accounts</li>
+                        <li>✓ All Basic Features</li>
+                        <li>✓ Unlimited Projects</li>
+                        <li>✓ Priority Support</li>
+                        <li>✓ Advanced Analytics</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- Premium Plan -->
+            <article class="pricing-card">
+                <div class="plan-icon">💎</div>
+                <h2>Premium</h2>
+                <p class="plan-description">For professionals and businesses.</p>
+
+                <div class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount" data-monthly="1999" data-yearly="1599">
+                        1999
+                    </span>
+                    <span class="period">/month</span>
+                </div>
+
+                <p class="billing-note">Billed monthly</p>
+
+                <button class="plan-btn" data-plan="Premium">
+                    Get Started
+                </button>
+
+                <div class="features">
+                    <h3>What's included</h3>
+                    <ul>
+                        <li>✓ Unlimited Users</li>
+                        <li>✓ All Pro Features</li>
+                        <li>✓ Unlimited Projects</li>
+                        <li>✓ 24/7 Support</li>
+                        <li>✓ Custom Integrations</li>
+                    </ul>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- Contact -->
+        <section class="contact-section">
+            <h2>Need a custom plan?</h2>
+            <p>Contact us for a solution that fits your requirements.</p>
+            <a href="mailto:your-email@example.com">Contact Sales →</a>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© <span id="year"></span> Pricing Plans. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

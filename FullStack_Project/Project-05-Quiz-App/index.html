@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Quiz<span>Master</span></h1>
+            <p>Test your knowledge and challenge yourself!</p>
+        </header>
+
+        <main class="quiz-card" id="quiz-card">
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1/5</span>
+                <span id="timer">⏱ 20s</span>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+
+            <h2 id="question">Loading question...</h2>
+
+            <div class="options" id="options"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" class="next-btn" disabled>
+                Next Question →
+            </button>
+
+        </main>
+
+        <section class="result-card hidden" id="result-card">
+            <div class="result-icon">🏆</div>
+            <h2>Quiz Completed!</h2>
+            <p>Your final score is:</p>
+
+            <div class="score" id="final-score">0/5</div>
+            <p id="result-message"></p>
+
+            <button id="restart-btn">Try Again ↻</button>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
